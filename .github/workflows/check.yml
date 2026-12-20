@@ -1,0 +1,22 @@
+name: Check
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  macos:
+    runs-on: macos-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Test simulated tunnels and panel decisions
+        run: ./tests/run.zsh
+      - name: Validate the terminal preview
+        run: /usr/bin/xmllint --noout docs/preview.svg

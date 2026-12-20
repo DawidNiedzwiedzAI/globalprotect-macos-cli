@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="424" viewBox="0 0 1080 424" role="img" aria-labelledby="title description">
+  <title id="title">gpvpn in a macOS shell</title>
+  <desc id="description">An illustrative session previews Connect, runs an example report sync once the tunnel is up and checks that it is still connected.</desc>
+  <defs>
+    <linearGradient id="frame" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#155863"/>
+      <stop offset=".52" stop-color="#20364d"/>
+      <stop offset="1" stop-color="#393665"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="424" fill="url(#frame)" rx="21"/>
+  <rect x="30" y="34" width="1020" height="366" fill="#060d17" opacity=".3" rx="14"/>
+  <rect x="30" y="27" width="1020" height="366" fill="#0c1521" stroke="#71839a" stroke-opacity=".65" rx="14"/>
+  <circle cx="66" cy="57" r="7" fill="#ff746d"/>
+  <circle cx="91" cy="57" r="7" fill="#ffc65a"/>
+  <circle cx="116" cy="57" r="7" fill="#4dd185"/>
+  <path d="M31 86h1018" stroke="#263949"/>
+  <g font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="26" fill="#eef5fc">
+    <text x="540" y="64" text-anchor="middle" fill="#b9c9dc" font-size="20">gpvpn · zsh</text>
+    <g fill="#55e3c2" font-weight="bold">
+      <text x="65" y="138">$</text>
+      <text x="65" y="232">$</text>
+      <text x="65" y="326">$</text>
+    </g>
+    <text x="100" y="138">gpvpn connect <tspan fill="#acbdff">--dry-run</tspan></text>
+    <text x="100" y="176" fill="#afc0d5">Would press connect</text>
+    <text x="100" y="232">gpvpn run <tspan fill="#acbdff">--silent --</tspan> ./sync-reports</text>
+    <text x="100" y="270" fill="#afc0d5">12 reports synced</text>
+    <text x="100" y="326">gpvpn status</text>
+    <text x="100" y="364" fill="#55e3c2">connected</text>
+  </g>
+</svg>
