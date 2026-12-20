@@ -1,8 +1,12 @@
 # gpvpn · GlobalProtect CLI for macOS
 
-Run a command once your GlobalProtect tunnel is up. **gpvpn** uses the menu bar app you already have, waits for the tunnel and runs your command with its original arguments and standard streams. The caller gets the command’s exit status. Everything ships in [one executable script](gpvpn).
+**gpvpn** connects through the GlobalProtect menu bar app on your Mac and runs your command once it detects the tunnel. Your program keeps its arguments, standard streams and exit status. All you need is [one script](gpvpn).
 
-[**Download source ZIP**](https://github.com/DawidNiedzwiedzAI/globalprotect-macos-cli/archive/refs/heads/main.zip) · [Quick start](#quick-start) · [Automation](#automation) · [Commands](#commands) · [Exit codes](#exit-codes) · [Compatibility](docs/testing.md) · [MIT](LICENSE)
+[![Download the latest gpvpn script](docs/download.svg)](https://github.com/DawidNiedzwiedzAI/globalprotect-macos-cli/releases/latest/download/gpvpn)
+
+[Latest release](https://github.com/DawidNiedzwiedzAI/globalprotect-macos-cli/releases/latest) · [Full project ZIP](https://github.com/DawidNiedzwiedzAI/globalprotect-macos-cli/releases/download/v0.2.1/globalprotect-macos-cli-0.2.1.zip) · [SHA-256 checksums](https://github.com/DawidNiedzwiedzAI/globalprotect-macos-cli/releases/download/v0.2.1/SHA256SUMS) · [Changelog](CHANGELOG.md)
+
+[Quick start](#quick-start) · [Automation](#automation) · [Commands](#commands) · [Exit codes](#exit-codes) · [Compatibility](docs/testing.md) · [MIT](LICENSE)
 
 ![Example terminal session. Preview Connect, run a report sync silently and check that the tunnel remains connected.](docs/preview.svg)
 
@@ -12,7 +16,9 @@ _Illustrative session with a fictional job. The sync command represents your own
 
 Use a Mac with **GlobalProtect configured for On-Demand connections** in `/Applications/GlobalProtect.app`. Connect manually once, select your usual portal and keep the menu bar icon visible. Follow your organization's rules for UI automation. [Palo Alto Networks documents the macOS panel and sign-in flow](https://docs.paloaltonetworks.com/globalprotect/user-guide/6-3/globalprotect-app-for-mac/use-the-globalprotect-app-for-mac).
 
-From a checkout or extracted ZIP, review `gpvpn` and try these checks in an unlocked session.
+Download [the standalone script](https://github.com/DawidNiedzwiedzAI/globalprotect-macos-cli/releases/latest/download/gpvpn) or extract the full project ZIP for examples and tests. In Terminal, open the folder containing `gpvpn`. Review the script and [verify your download](#verify-your-download) before running it.
+
+Try these checks in an unlocked session. They leave the VPN connection unchanged.
 
 ```sh
 chmod +x ./gpvpn
@@ -32,6 +38,16 @@ If you are ready to connect, try a job that only prints a message.
 ```
 
 Complete any sign-in or MFA in the app or browser. **The VPN stays connected** when the job finishes. Use `./gpvpn disconnect` when it is safe to end the session.
+
+### Verify your download
+
+Compare the output for your file with its entry in `SHA256SUMS` from the [same release](https://github.com/DawidNiedzwiedzAI/globalprotect-macos-cli/releases/tag/v0.2.1). Use the original filename.
+
+```sh
+shasum -a 256 gpvpn
+```
+
+For the full project, run `shasum -a 256 globalprotect-macos-cli-0.2.1.zip` before extraction. If you downloaded both files and `SHA256SUMS` into one directory, run `shasum -a 256 -c SHA256SUMS` and expect two `OK` results. The checksums cover the two attached files. GitHub generates separate source archives.
 
 ### Optional installation
 

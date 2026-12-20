@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="204" height="42" viewBox="0 0 204 42" role="img" aria-labelledby="title">
+  <title id="title">Download the latest gpvpn script</title>
+  <rect x=".5" y=".5" width="203" height="41" rx="9" fill="#0c343e" stroke="#29887e"/>
+  <path d="M25 11.5v13m-5.5-5.5 5.5 5.5 5.5-5.5M16 25.5v2.3a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-2.3" fill="none" stroke="#55e3c2" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="118" y="26.5" text-anchor="middle" fill="#f3fffd" font-family="-apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="600">Download gpvpn</text>
+</svg>
