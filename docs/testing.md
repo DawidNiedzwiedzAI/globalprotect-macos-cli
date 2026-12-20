@@ -2,7 +2,9 @@
 
 ## Compatibility
 
-The reference setup uses Apple silicon, macOS 27.2.1, GlobalProtect 6.3.3-1199 and an On-Demand IPv4 tunnel. The 0.2.0 prototype completed a live connect, job and disconnect cycle on this setup. The changes in 0.2.1 have offline coverage. A new live cycle is still needed before release.
+**Verified on one Mac** with Apple silicon, macOS 27.2.1, GlobalProtect 6.3.3-1199 and an On-Demand profile. In Terminal, gpvpn 0.2.1 previewed Connect and established a tunnel. The test job printed `Job started` and returned the expected exit code 7 both on the initial connection and when run again with the tunnel active. The test then previewed Disconnect, disconnected and confirmed that `status` returned 1.
+
+Test the actual launcher you plan to use. On the same Mac, a restricted launcher could read the disconnected state but could not confirm the panel action. A successful status check alone does not establish permission to control the panel.
 
 IPv6 matching has synthetic coverage only. The detector compares the address text after removing a scope suffix and normalizing case. Equivalent IPv6 spellings may differ. Other client versions, localized panels, multiple portals and managed configurations need individual testing.
 

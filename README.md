@@ -2,7 +2,7 @@
 
 Run a command once your GlobalProtect tunnel is up. **gpvpn** uses the menu bar app you already have, waits for the tunnel and runs your command with its original arguments and standard streams. The caller gets the command’s exit status. Everything ships in [one executable script](gpvpn).
 
-[Quick start](#quick-start) · [Automation](#automation) · [Commands](#commands) · [Exit codes](#exit-codes) · [Compatibility](docs/testing.md) · [MIT](LICENSE)
+[**Download source ZIP**](https://github.com/DawidNiedzwiedzAI/globalprotect-macos-cli/archive/refs/heads/main.zip) · [Quick start](#quick-start) · [Automation](#automation) · [Commands](#commands) · [Exit codes](#exit-codes) · [Compatibility](docs/testing.md) · [MIT](LICENSE)
 
 ![Example terminal session. Preview Connect, run a report sync silently and check that the tunnel remains connected.](docs/preview.svg)
 
